@@ -1,0 +1,9 @@
+[review_agent]
+# Apply the SKILL.md files under .qodo/skills/ to every review.
+enable_skills_agent = true
+# Follow a repo-root REVIEW.md when one exists.
+enable_review_md = true
+
+[github_app]
+# Review pull requests opened by an app account too.
+ignore_bot_pr = false
