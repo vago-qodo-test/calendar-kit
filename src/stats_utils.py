@@ -4,6 +4,18 @@ from __future__ import annotations
 from collections.abc import Sequence
 
 
+def mean(values: Sequence[float]) -> float:
+    """Return the arithmetic mean of values.
+
+    Examples:
+        >>> mean([1, 2, 3])
+        2.0
+    """
+    if not values:
+        raise ValueError("mean of empty sequence")
+    return sum(values) / len(values)
+
+
 def median(values: Sequence[float]) -> float:
     """Return the median of values.
 
