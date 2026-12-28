@@ -47,3 +47,8 @@ def subtract_days(start: date, n: int) -> date:
 def is_weekend(d: date) -> bool:
     """Saturday (5) and Sunday (6) are weekends."""
     return d.weekday() >= 5
+
+
+def is_weekday(d: date) -> bool:
+    """Monday through Friday. Inverse of is_weekend."""
+    return not is_weekend(d)

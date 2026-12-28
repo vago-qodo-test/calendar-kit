@@ -4,7 +4,7 @@ from __future__ import annotations
 import unittest
 from datetime import date
 
-from src.date_utils import DateRange, add_days, is_weekend, subtract_days
+from src.date_utils import DateRange, add_days, is_weekday, is_weekend, subtract_days
 from src.parser import parse_date_range
 
 
@@ -32,6 +32,12 @@ class TestIsWeekend(unittest.TestCase):
 
     def test_is_weekend_monday_is_not_weekend(self) -> None:
         self.assertFalse(is_weekend(date(2026, 1, 5)))
+
+
+class TestIsWeekday(unittest.TestCase):
+    def test_is_weekday_friday_and_saturday(self) -> None:
+        self.assertTrue(is_weekday(date(2026, 1, 2)))
+        self.assertFalse(is_weekday(date(2026, 1, 3)))
 
 
 class TestDateRange(unittest.TestCase):
